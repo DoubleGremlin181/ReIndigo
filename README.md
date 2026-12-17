@@ -1,7 +1,7 @@
 # ReIndigo
 
 > [!WARNING]
-> **ReIndigo is deprecated and no longer maintained.** This repository is archived and read-only. [kavi.sh](https://kavi.sh) no longer uses it. For an actively maintained theme, see the original [Indigo](https://github.com/sergiokopplin/indigo).
+> **ReIndigo is deprecated and no longer maintained.** This repository is archived and read-only. [kavi.sh](https://kavi.sh) no longer uses it. It was a fork of [Indigo](https://github.com/sergiokopplin/indigo) by Sérgio Kopplin.
 
 A minimalist Jekyll template for personal websites and blogs.
 
